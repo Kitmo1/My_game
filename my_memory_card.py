@@ -186,4 +186,5 @@ window.show()
 
 app.exec()
 
-# это мое первое изменения файла на github
+# это мое второе изменения файла на github
+print("Hello world")
