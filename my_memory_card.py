@@ -185,3 +185,5 @@ window.resize(500, 300)
 window.show()
 
 app.exec()
+
+# это мое первое изменения файла на github
