@@ -183,8 +183,3 @@ window.setWindowTitle('Memo Card')
 ask(questions_list[current_question]) 
 window.resize(500, 300)
 window.show()
-
-app.exec()
-
-# это мое второе изменения файла на github
-print("Hello world")
